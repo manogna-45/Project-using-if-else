@@ -1,4 +1,4 @@
-# These are the projects i did using if-else
+# These are the projects i did
 
 - Cafe_coffee
 - Number_Guessing_Game
